@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "grokbot-comptools"
-version = "0.12.0"
+version = "0.13.0"
 description = "Filtered document, table and web-page digests, plus geocode and printable US points map helpers for the Grok Bot computer"
 readme = "README.md"
 license = { text = "Apache-2.0" }
