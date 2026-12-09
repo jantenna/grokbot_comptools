@@ -1,0 +1,7 @@
+CONUS state outlines for `gb map`.
+
+Geometry is a CONUS + DC subset of the widely published `us-states.json`
+(FIPS identifiers + state name), which traces to U.S. Census Bureau
+cartographic boundary files (public domain U.S. government work). Extra
+choropleth attributes from the demo file were dropped. Coordinates rounded
+to 4 decimal degrees. Alaska, Hawaii, and territories omitted (CONUS figure).

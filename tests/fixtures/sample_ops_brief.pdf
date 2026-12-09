@@ -1,0 +1,2281 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R 28 0 R 30 0 R 32 0 R 34 0 R 36 0 R 38 0 R 40 0 R 42 0 R] /Count 20 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+5 0 obj
+<< /Length 3924 >>
+stream
+BT
+/F1 10 Tf
+50 742 Td
+(Quarterly Ops Brief -- Page 1) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 1.1: Operational note on inventory cycle 11. Vendors Alpha-1, Beta-1, and Gamma-2 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 3 if delay exceeds 3 days. Cross-ref PO-2026-001-01.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 1.2: Operational note on inventory cycle 12. Vendors Alpha-1, Beta-2, and Gamma-3 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 4 if delay exceeds 4 days. Cross-ref PO-2026-001-02.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 1.3: Operational note on inventory cycle 13. Vendors Alpha-1, Beta-3, and Gamma-4 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recommende) Tj
+0 -14 Td
+(d action: escalate to desk 1 if delay exceeds 5 days. Cross-ref PO-2026-001-03.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 1.4: Operational note on inventory cycle 14. Vendors Alpha-1, Beta-4, and Gamma-5 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 2 if delay exceeds 6 days. Cross-ref PO-2026-001-04.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 1.5: Operational note on inventory cycle 15. Vendors Alpha-1, Beta-5, and Gamma-6 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Recommende) Tj
+0 -14 Td
+(d action: escalate to desk 3 if delay exceeds 7 days. Cross-ref PO-2026-001-05.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 1.6: Operational note on inventory cycle 16. Vendors Alpha-1, Beta-6, and Gamma-7 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recommende) Tj
+0 -14 Td
+(d action: escalate to desk 4 if delay exceeds 8 days. Cross-ref PO-2026-001-06.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 1.7: Operational note on inventory cycle 17. Vendors Alpha-1, Beta-7, and Gamma-8 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=True. Recommende) Tj
+0 -14 Td
+(d action: escalate to desk 1 if delay exceeds 9 days. Cross-ref PO-2026-001-07.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 1.8: Operational note on inventory cycle 18. Vendors Alpha-1, Beta-8, and Gamma-9 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 2 if delay exceeds 10 days. Cross-ref PO-2026-001-08.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 1.9: Operational note on inventory cycle 19. Vendors Alpha-1, Beta-9, and Gamma-10) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 3 if delay exceeds 11 days. Cross-ref PO-2026-001-09.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 1.10: Operational note on inventory cycle 20. Vendors Alpha-1, Beta-10, and Gamma-) Tj
+0 -14 Td
+(11 shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Recomme) Tj
+0 -14 Td
+(nded action: escalate to desk 4 if delay exceeds 12 days. Cross-ref PO-2026-001-10.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 1.11: Operational note on inventory cycle 21. Vendors Alpha-1, Beta-11, and Gamma-) Tj
+0 -14 Td
+(12 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 1 if delay exceeds 13 days. Cross-ref PO-2026-001-11.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 1.12: Operational note on inventory cycle 22. Vendors Alpha-1, Beta-12, and Gamma-) Tj
+0 -14 Td
+(13 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomme) Tj
+0 -14 Td
+(nded action: escalate to desk 2 if delay exceeds 14 days. Cross-ref PO-2026-001-12.) Tj
+0 -14 Td
+() Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 3925 >>
+stream
+BT
+/F1 10 Tf
+50 742 Td
+(Quarterly Ops Brief -- Page 2) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 2.1: Operational note on inventory cycle 21. Vendors Alpha-2, Beta-1, and Gamma-3 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 4 if delay exceeds 3 days. Cross-ref PO-2026-002-01.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 2.2: Operational note on inventory cycle 22. Vendors Alpha-2, Beta-2, and Gamma-4 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 1 if delay exceeds 4 days. Cross-ref PO-2026-002-02.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 2.3: Operational note on inventory cycle 23. Vendors Alpha-2, Beta-3, and Gamma-5 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recommende) Tj
+0 -14 Td
+(d action: escalate to desk 2 if delay exceeds 5 days. Cross-ref PO-2026-002-03.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 2.4: Operational note on inventory cycle 24. Vendors Alpha-2, Beta-4, and Gamma-6 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 3 if delay exceeds 6 days. Cross-ref PO-2026-002-04.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 2.5: Operational note on inventory cycle 25. Vendors Alpha-2, Beta-5, and Gamma-7 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Recommende) Tj
+0 -14 Td
+(d action: escalate to desk 4 if delay exceeds 7 days. Cross-ref PO-2026-002-05.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 2.6: Operational note on inventory cycle 26. Vendors Alpha-2, Beta-6, and Gamma-8 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recommende) Tj
+0 -14 Td
+(d action: escalate to desk 1 if delay exceeds 8 days. Cross-ref PO-2026-002-06.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 2.7: Operational note on inventory cycle 27. Vendors Alpha-2, Beta-7, and Gamma-9 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=True. Recommende) Tj
+0 -14 Td
+(d action: escalate to desk 2 if delay exceeds 9 days. Cross-ref PO-2026-002-07.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 2.8: Operational note on inventory cycle 28. Vendors Alpha-2, Beta-8, and Gamma-10) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommen) Tj
+0 -14 Td
+(ded action: escalate to desk 3 if delay exceeds 10 days. Cross-ref PO-2026-002-08.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 2.9: Operational note on inventory cycle 29. Vendors Alpha-2, Beta-9, and Gamma-11) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 4 if delay exceeds 11 days. Cross-ref PO-2026-002-09.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 2.10: Operational note on inventory cycle 30. Vendors Alpha-2, Beta-10, and Gamma-) Tj
+0 -14 Td
+(12 shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Recomme) Tj
+0 -14 Td
+(nded action: escalate to desk 1 if delay exceeds 12 days. Cross-ref PO-2026-002-10.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 2.11: Operational note on inventory cycle 31. Vendors Alpha-2, Beta-11, and Gamma-) Tj
+0 -14 Td
+(13 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 2 if delay exceeds 13 days. Cross-ref PO-2026-002-11.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 2.12: Operational note on inventory cycle 32. Vendors Alpha-2, Beta-12, and Gamma-) Tj
+0 -14 Td
+(14 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomme) Tj
+0 -14 Td
+(nded action: escalate to desk 3 if delay exceeds 14 days. Cross-ref PO-2026-002-12.) Tj
+0 -14 Td
+() Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 9 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+9 0 obj
+<< /Length 3926 >>
+stream
+BT
+/F1 10 Tf
+50 742 Td
+(Quarterly Ops Brief -- Page 3) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 3.1: Operational note on inventory cycle 31. Vendors Alpha-3, Beta-1, and Gamma-4 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 1 if delay exceeds 3 days. Cross-ref PO-2026-003-01.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 3.2: Operational note on inventory cycle 32. Vendors Alpha-3, Beta-2, and Gamma-5 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 2 if delay exceeds 4 days. Cross-ref PO-2026-003-02.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 3.3: Operational note on inventory cycle 33. Vendors Alpha-3, Beta-3, and Gamma-6 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recommende) Tj
+0 -14 Td
+(d action: escalate to desk 3 if delay exceeds 5 days. Cross-ref PO-2026-003-03.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 3.4: Operational note on inventory cycle 34. Vendors Alpha-3, Beta-4, and Gamma-7 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 4 if delay exceeds 6 days. Cross-ref PO-2026-003-04.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 3.5: Operational note on inventory cycle 35. Vendors Alpha-3, Beta-5, and Gamma-8 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Recommende) Tj
+0 -14 Td
+(d action: escalate to desk 1 if delay exceeds 7 days. Cross-ref PO-2026-003-05.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 3.6: Operational note on inventory cycle 36. Vendors Alpha-3, Beta-6, and Gamma-9 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recommende) Tj
+0 -14 Td
+(d action: escalate to desk 2 if delay exceeds 8 days. Cross-ref PO-2026-003-06.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 3.7: Operational note on inventory cycle 37. Vendors Alpha-3, Beta-7, and Gamma-10) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=True. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 3 if delay exceeds 9 days. Cross-ref PO-2026-003-07.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 3.8: Operational note on inventory cycle 38. Vendors Alpha-3, Beta-8, and Gamma-11) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommen) Tj
+0 -14 Td
+(ded action: escalate to desk 4 if delay exceeds 10 days. Cross-ref PO-2026-003-08.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 3.9: Operational note on inventory cycle 39. Vendors Alpha-3, Beta-9, and Gamma-12) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 1 if delay exceeds 11 days. Cross-ref PO-2026-003-09.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 3.10: Operational note on inventory cycle 40. Vendors Alpha-3, Beta-10, and Gamma-) Tj
+0 -14 Td
+(13 shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Recomme) Tj
+0 -14 Td
+(nded action: escalate to desk 2 if delay exceeds 12 days. Cross-ref PO-2026-003-10.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 3.11: Operational note on inventory cycle 41. Vendors Alpha-3, Beta-11, and Gamma-) Tj
+0 -14 Td
+(14 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 3 if delay exceeds 13 days. Cross-ref PO-2026-003-11.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 3.12: Operational note on inventory cycle 42. Vendors Alpha-3, Beta-12, and Gamma-) Tj
+0 -14 Td
+(15 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomme) Tj
+0 -14 Td
+(nded action: escalate to desk 4 if delay exceeds 14 days. Cross-ref PO-2026-003-12.) Tj
+0 -14 Td
+() Tj
+ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 11 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+11 0 obj
+<< /Length 3927 >>
+stream
+BT
+/F1 10 Tf
+50 742 Td
+(Quarterly Ops Brief -- Page 4) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 4.1: Operational note on inventory cycle 41. Vendors Alpha-4, Beta-1, and Gamma-5 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 2 if delay exceeds 3 days. Cross-ref PO-2026-004-01.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 4.2: Operational note on inventory cycle 42. Vendors Alpha-4, Beta-2, and Gamma-6 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 3 if delay exceeds 4 days. Cross-ref PO-2026-004-02.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 4.3: Operational note on inventory cycle 43. Vendors Alpha-4, Beta-3, and Gamma-7 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recommende) Tj
+0 -14 Td
+(d action: escalate to desk 4 if delay exceeds 5 days. Cross-ref PO-2026-004-03.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 4.4: Operational note on inventory cycle 44. Vendors Alpha-4, Beta-4, and Gamma-8 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 1 if delay exceeds 6 days. Cross-ref PO-2026-004-04.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 4.5: Operational note on inventory cycle 45. Vendors Alpha-4, Beta-5, and Gamma-9 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Recommende) Tj
+0 -14 Td
+(d action: escalate to desk 2 if delay exceeds 7 days. Cross-ref PO-2026-004-05.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 4.6: Operational note on inventory cycle 46. Vendors Alpha-4, Beta-6, and Gamma-10) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 3 if delay exceeds 8 days. Cross-ref PO-2026-004-06.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 4.7: Operational note on inventory cycle 47. Vendors Alpha-4, Beta-7, and Gamma-11) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=True. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 4 if delay exceeds 9 days. Cross-ref PO-2026-004-07.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 4.8: Operational note on inventory cycle 48. Vendors Alpha-4, Beta-8, and Gamma-12) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommen) Tj
+0 -14 Td
+(ded action: escalate to desk 1 if delay exceeds 10 days. Cross-ref PO-2026-004-08.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 4.9: Operational note on inventory cycle 49. Vendors Alpha-4, Beta-9, and Gamma-13) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 2 if delay exceeds 11 days. Cross-ref PO-2026-004-09.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 4.10: Operational note on inventory cycle 50. Vendors Alpha-4, Beta-10, and Gamma-) Tj
+0 -14 Td
+(14 shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Recomme) Tj
+0 -14 Td
+(nded action: escalate to desk 3 if delay exceeds 12 days. Cross-ref PO-2026-004-10.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 4.11: Operational note on inventory cycle 51. Vendors Alpha-4, Beta-11, and Gamma-) Tj
+0 -14 Td
+(15 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 4 if delay exceeds 13 days. Cross-ref PO-2026-004-11.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 4.12: Operational note on inventory cycle 52. Vendors Alpha-4, Beta-12, and Gamma-) Tj
+0 -14 Td
+(16 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomme) Tj
+0 -14 Td
+(nded action: escalate to desk 1 if delay exceeds 14 days. Cross-ref PO-2026-004-12.) Tj
+0 -14 Td
+() Tj
+ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 13 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+13 0 obj
+<< /Length 3928 >>
+stream
+BT
+/F1 10 Tf
+50 742 Td
+(Quarterly Ops Brief -- Page 5) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 5.1: Operational note on inventory cycle 51. Vendors Alpha-5, Beta-1, and Gamma-6 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 3 if delay exceeds 3 days. Cross-ref PO-2026-005-01.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 5.2: Operational note on inventory cycle 52. Vendors Alpha-5, Beta-2, and Gamma-7 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 4 if delay exceeds 4 days. Cross-ref PO-2026-005-02.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 5.3: Operational note on inventory cycle 53. Vendors Alpha-5, Beta-3, and Gamma-8 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recommende) Tj
+0 -14 Td
+(d action: escalate to desk 1 if delay exceeds 5 days. Cross-ref PO-2026-005-03.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 5.4: Operational note on inventory cycle 54. Vendors Alpha-5, Beta-4, and Gamma-9 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 2 if delay exceeds 6 days. Cross-ref PO-2026-005-04.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 5.5: Operational note on inventory cycle 55. Vendors Alpha-5, Beta-5, and Gamma-10) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 3 if delay exceeds 7 days. Cross-ref PO-2026-005-05.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 5.6: Operational note on inventory cycle 56. Vendors Alpha-5, Beta-6, and Gamma-11) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 4 if delay exceeds 8 days. Cross-ref PO-2026-005-06.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 5.7: Operational note on inventory cycle 57. Vendors Alpha-5, Beta-7, and Gamma-12) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=True. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 1 if delay exceeds 9 days. Cross-ref PO-2026-005-07.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 5.8: Operational note on inventory cycle 58. Vendors Alpha-5, Beta-8, and Gamma-13) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommen) Tj
+0 -14 Td
+(ded action: escalate to desk 2 if delay exceeds 10 days. Cross-ref PO-2026-005-08.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 5.9: Operational note on inventory cycle 59. Vendors Alpha-5, Beta-9, and Gamma-14) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 3 if delay exceeds 11 days. Cross-ref PO-2026-005-09.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 5.10: Operational note on inventory cycle 60. Vendors Alpha-5, Beta-10, and Gamma-) Tj
+0 -14 Td
+(15 shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Recomme) Tj
+0 -14 Td
+(nded action: escalate to desk 4 if delay exceeds 12 days. Cross-ref PO-2026-005-10.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 5.11: Operational note on inventory cycle 61. Vendors Alpha-5, Beta-11, and Gamma-) Tj
+0 -14 Td
+(16 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 1 if delay exceeds 13 days. Cross-ref PO-2026-005-11.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 5.12: Operational note on inventory cycle 62. Vendors Alpha-5, Beta-12, and Gamma-) Tj
+0 -14 Td
+(17 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomme) Tj
+0 -14 Td
+(nded action: escalate to desk 2 if delay exceeds 14 days. Cross-ref PO-2026-005-12.) Tj
+0 -14 Td
+() Tj
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 15 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+15 0 obj
+<< /Length 3929 >>
+stream
+BT
+/F1 10 Tf
+50 742 Td
+(Quarterly Ops Brief -- Page 6) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 6.1: Operational note on inventory cycle 61. Vendors Alpha-6, Beta-1, and Gamma-7 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 4 if delay exceeds 3 days. Cross-ref PO-2026-006-01.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 6.2: Operational note on inventory cycle 62. Vendors Alpha-6, Beta-2, and Gamma-8 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 1 if delay exceeds 4 days. Cross-ref PO-2026-006-02.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 6.3: Operational note on inventory cycle 63. Vendors Alpha-6, Beta-3, and Gamma-9 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recommende) Tj
+0 -14 Td
+(d action: escalate to desk 2 if delay exceeds 5 days. Cross-ref PO-2026-006-03.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 6.4: Operational note on inventory cycle 64. Vendors Alpha-6, Beta-4, and Gamma-10) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommen) Tj
+0 -14 Td
+(ded action: escalate to desk 3 if delay exceeds 6 days. Cross-ref PO-2026-006-04.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 6.5: Operational note on inventory cycle 65. Vendors Alpha-6, Beta-5, and Gamma-11) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 4 if delay exceeds 7 days. Cross-ref PO-2026-006-05.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 6.6: Operational note on inventory cycle 66. Vendors Alpha-6, Beta-6, and Gamma-12) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 1 if delay exceeds 8 days. Cross-ref PO-2026-006-06.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 6.7: Operational note on inventory cycle 67. Vendors Alpha-6, Beta-7, and Gamma-13) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=True. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 2 if delay exceeds 9 days. Cross-ref PO-2026-006-07.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 6.8: Operational note on inventory cycle 68. Vendors Alpha-6, Beta-8, and Gamma-14) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommen) Tj
+0 -14 Td
+(ded action: escalate to desk 3 if delay exceeds 10 days. Cross-ref PO-2026-006-08.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 6.9: Operational note on inventory cycle 69. Vendors Alpha-6, Beta-9, and Gamma-15) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 4 if delay exceeds 11 days. Cross-ref PO-2026-006-09.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 6.10: Operational note on inventory cycle 70. Vendors Alpha-6, Beta-10, and Gamma-) Tj
+0 -14 Td
+(16 shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Recomme) Tj
+0 -14 Td
+(nded action: escalate to desk 1 if delay exceeds 12 days. Cross-ref PO-2026-006-10.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 6.11: Operational note on inventory cycle 71. Vendors Alpha-6, Beta-11, and Gamma-) Tj
+0 -14 Td
+(17 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 2 if delay exceeds 13 days. Cross-ref PO-2026-006-11.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 6.12: Operational note on inventory cycle 72. Vendors Alpha-6, Beta-12, and Gamma-) Tj
+0 -14 Td
+(18 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomme) Tj
+0 -14 Td
+(nded action: escalate to desk 3 if delay exceeds 14 days. Cross-ref PO-2026-006-12.) Tj
+0 -14 Td
+() Tj
+ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 17 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+17 0 obj
+<< /Length 3883 >>
+stream
+BT
+/F1 10 Tf
+50 742 Td
+(Quarterly Ops Brief -- Page 7) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(CRITICAL FINDING: Warehouse B cold-chain breach on 2026-08-12 affected lot LOT-4481. Quara) Tj
+0 -14 Td
+(ntine remaining units and notify QA.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 7.1: Operational note on inventory cycle 71. Vendors Alpha-7, Beta-1, and Gamma-8 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 1 if delay exceeds 3 days. Cross-ref PO-2026-007-01.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 7.2: Operational note on inventory cycle 72. Vendors Alpha-7, Beta-2, and Gamma-9 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 2 if delay exceeds 4 days. Cross-ref PO-2026-007-02.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 7.3: Operational note on inventory cycle 73. Vendors Alpha-7, Beta-3, and Gamma-10) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 3 if delay exceeds 5 days. Cross-ref PO-2026-007-03.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 7.4: Operational note on inventory cycle 74. Vendors Alpha-7, Beta-4, and Gamma-11) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommen) Tj
+0 -14 Td
+(ded action: escalate to desk 4 if delay exceeds 6 days. Cross-ref PO-2026-007-04.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 7.5: Operational note on inventory cycle 75. Vendors Alpha-7, Beta-5, and Gamma-12) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 1 if delay exceeds 7 days. Cross-ref PO-2026-007-05.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 7.6: Operational note on inventory cycle 76. Vendors Alpha-7, Beta-6, and Gamma-13) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 2 if delay exceeds 8 days. Cross-ref PO-2026-007-06.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 7.7: Operational note on inventory cycle 77. Vendors Alpha-7, Beta-7, and Gamma-14) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=True. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 3 if delay exceeds 9 days. Cross-ref PO-2026-007-07.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 7.8: Operational note on inventory cycle 78. Vendors Alpha-7, Beta-8, and Gamma-15) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommen) Tj
+0 -14 Td
+(ded action: escalate to desk 4 if delay exceeds 10 days. Cross-ref PO-2026-007-08.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 7.9: Operational note on inventory cycle 79. Vendors Alpha-7, Beta-9, and Gamma-16) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 1 if delay exceeds 11 days. Cross-ref PO-2026-007-09.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 7.10: Operational note on inventory cycle 80. Vendors Alpha-7, Beta-10, and Gamma-) Tj
+0 -14 Td
+(17 shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Recomme) Tj
+0 -14 Td
+(nded action: escalate to desk 2 if delay exceeds 12 days. Cross-ref PO-2026-007-10.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 7.11: Operational note on inventory cycle 81. Vendors Alpha-7, Beta-11, and Gamma-) Tj
+0 -14 Td
+(18 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 3 if delay exceeds 13 days. Cross-ref PO-2026-007-11.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 7.12: Operational note on inventory cycle 82. Vendors Alpha-7, Beta-12, and Gamma-) Tj
+ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 19 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+19 0 obj
+<< /Length 3931 >>
+stream
+BT
+/F1 10 Tf
+50 742 Td
+(Quarterly Ops Brief -- Page 8) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 8.1: Operational note on inventory cycle 81. Vendors Alpha-8, Beta-1, and Gamma-9 ) Tj
+0 -14 Td
+(shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 2 if delay exceeds 3 days. Cross-ref PO-2026-008-01.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 8.2: Operational note on inventory cycle 82. Vendors Alpha-8, Beta-2, and Gamma-10) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommen) Tj
+0 -14 Td
+(ded action: escalate to desk 3 if delay exceeds 4 days. Cross-ref PO-2026-008-02.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 8.3: Operational note on inventory cycle 83. Vendors Alpha-8, Beta-3, and Gamma-11) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 4 if delay exceeds 5 days. Cross-ref PO-2026-008-03.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 8.4: Operational note on inventory cycle 84. Vendors Alpha-8, Beta-4, and Gamma-12) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommen) Tj
+0 -14 Td
+(ded action: escalate to desk 1 if delay exceeds 6 days. Cross-ref PO-2026-008-04.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 8.5: Operational note on inventory cycle 85. Vendors Alpha-8, Beta-5, and Gamma-13) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 2 if delay exceeds 7 days. Cross-ref PO-2026-008-05.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 8.6: Operational note on inventory cycle 86. Vendors Alpha-8, Beta-6, and Gamma-14) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 3 if delay exceeds 8 days. Cross-ref PO-2026-008-06.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 8.7: Operational note on inventory cycle 87. Vendors Alpha-8, Beta-7, and Gamma-15) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=True. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 4 if delay exceeds 9 days. Cross-ref PO-2026-008-07.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 8.8: Operational note on inventory cycle 88. Vendors Alpha-8, Beta-8, and Gamma-16) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommen) Tj
+0 -14 Td
+(ded action: escalate to desk 1 if delay exceeds 10 days. Cross-ref PO-2026-008-08.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 8.9: Operational note on inventory cycle 89. Vendors Alpha-8, Beta-9, and Gamma-17) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 2 if delay exceeds 11 days. Cross-ref PO-2026-008-09.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 8.10: Operational note on inventory cycle 90. Vendors Alpha-8, Beta-10, and Gamma-) Tj
+0 -14 Td
+(18 shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Recomme) Tj
+0 -14 Td
+(nded action: escalate to desk 3 if delay exceeds 12 days. Cross-ref PO-2026-008-10.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 8.11: Operational note on inventory cycle 91. Vendors Alpha-8, Beta-11, and Gamma-) Tj
+0 -14 Td
+(19 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 4 if delay exceeds 13 days. Cross-ref PO-2026-008-11.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 8.12: Operational note on inventory cycle 92. Vendors Alpha-8, Beta-12, and Gamma-) Tj
+0 -14 Td
+(20 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomme) Tj
+0 -14 Td
+(nded action: escalate to desk 1 if delay exceeds 14 days. Cross-ref PO-2026-008-12.) Tj
+0 -14 Td
+() Tj
+ET
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 21 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+21 0 obj
+<< /Length 3935 >>
+stream
+BT
+/F1 10 Tf
+50 742 Td
+(Quarterly Ops Brief -- Page 9) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 9.1: Operational note on inventory cycle 91. Vendors Alpha-9, Beta-1, and Gamma-10) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommen) Tj
+0 -14 Td
+(ded action: escalate to desk 3 if delay exceeds 3 days. Cross-ref PO-2026-009-01.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 9.2: Operational note on inventory cycle 92. Vendors Alpha-9, Beta-2, and Gamma-11) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommen) Tj
+0 -14 Td
+(ded action: escalate to desk 4 if delay exceeds 4 days. Cross-ref PO-2026-009-02.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 9.3: Operational note on inventory cycle 93. Vendors Alpha-9, Beta-3, and Gamma-12) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 1 if delay exceeds 5 days. Cross-ref PO-2026-009-03.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 9.4: Operational note on inventory cycle 94. Vendors Alpha-9, Beta-4, and Gamma-13) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommen) Tj
+0 -14 Td
+(ded action: escalate to desk 2 if delay exceeds 6 days. Cross-ref PO-2026-009-04.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 9.5: Operational note on inventory cycle 95. Vendors Alpha-9, Beta-5, and Gamma-14) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 3 if delay exceeds 7 days. Cross-ref PO-2026-009-05.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 9.6: Operational note on inventory cycle 96. Vendors Alpha-9, Beta-6, and Gamma-15) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 4 if delay exceeds 8 days. Cross-ref PO-2026-009-06.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 9.7: Operational note on inventory cycle 97. Vendors Alpha-9, Beta-7, and Gamma-16) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=True. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 1 if delay exceeds 9 days. Cross-ref PO-2026-009-07.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 9.8: Operational note on inventory cycle 98. Vendors Alpha-9, Beta-8, and Gamma-17) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recommen) Tj
+0 -14 Td
+(ded action: escalate to desk 2 if delay exceeds 10 days. Cross-ref PO-2026-009-08.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 9.9: Operational note on inventory cycle 99. Vendors Alpha-9, Beta-9, and Gamma-18) Tj
+0 -14 Td
+( shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recommend) Tj
+0 -14 Td
+(ed action: escalate to desk 3 if delay exceeds 11 days. Cross-ref PO-2026-009-09.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 9.10: Operational note on inventory cycle 100. Vendors Alpha-9, Beta-10, and Gamma) Tj
+0 -14 Td
+(-19 shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 4 if delay exceeds 12 days. Cross-ref PO-2026-009-10.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 9.11: Operational note on inventory cycle 101. Vendors Alpha-9, Beta-11, and Gamma) Tj
+0 -14 Td
+(-20 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 1 if delay exceeds 13 days. Cross-ref PO-2026-009-11.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 9.12: Operational note on inventory cycle 102. Vendors Alpha-9, Beta-12, and Gamma) Tj
+0 -14 Td
+(-21 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 2 if delay exceeds 14 days. Cross-ref PO-2026-009-12.) Tj
+0 -14 Td
+() Tj
+ET
+endstream
+endobj
+22 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 23 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+23 0 obj
+<< /Length 3969 >>
+stream
+BT
+/F1 10 Tf
+50 742 Td
+(Quarterly Ops Brief -- Page 10) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 10.1: Operational note on inventory cycle 101. Vendors Alpha-10, Beta-1, and Gamma) Tj
+0 -14 Td
+(-11 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 4 if delay exceeds 3 days. Cross-ref PO-2026-010-01.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 10.2: Operational note on inventory cycle 102. Vendors Alpha-10, Beta-2, and Gamma) Tj
+0 -14 Td
+(-12 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 1 if delay exceeds 4 days. Cross-ref PO-2026-010-02.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 10.3: Operational note on inventory cycle 103. Vendors Alpha-10, Beta-3, and Gamma) Tj
+0 -14 Td
+(-13 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 2 if delay exceeds 5 days. Cross-ref PO-2026-010-03.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 10.4: Operational note on inventory cycle 104. Vendors Alpha-10, Beta-4, and Gamma) Tj
+0 -14 Td
+(-14 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 3 if delay exceeds 6 days. Cross-ref PO-2026-010-04.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 10.5: Operational note on inventory cycle 105. Vendors Alpha-10, Beta-5, and Gamma) Tj
+0 -14 Td
+(-15 shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 4 if delay exceeds 7 days. Cross-ref PO-2026-010-05.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 10.6: Operational note on inventory cycle 106. Vendors Alpha-10, Beta-6, and Gamma) Tj
+0 -14 Td
+(-16 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 1 if delay exceeds 8 days. Cross-ref PO-2026-010-06.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 10.7: Operational note on inventory cycle 107. Vendors Alpha-10, Beta-7, and Gamma) Tj
+0 -14 Td
+(-17 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=True. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 2 if delay exceeds 9 days. Cross-ref PO-2026-010-07.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 10.8: Operational note on inventory cycle 108. Vendors Alpha-10, Beta-8, and Gamma) Tj
+0 -14 Td
+(-18 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 3 if delay exceeds 10 days. Cross-ref PO-2026-010-08.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 10.9: Operational note on inventory cycle 109. Vendors Alpha-10, Beta-9, and Gamma) Tj
+0 -14 Td
+(-19 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 4 if delay exceeds 11 days. Cross-ref PO-2026-010-09.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 10.10: Operational note on inventory cycle 110. Vendors Alpha-10, Beta-10, and Gam) Tj
+0 -14 Td
+(ma-20 shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Reco) Tj
+0 -14 Td
+(mmended action: escalate to desk 1 if delay exceeds 12 days. Cross-ref PO-2026-010-10.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 10.11: Operational note on inventory cycle 111. Vendors Alpha-10, Beta-11, and Gam) Tj
+0 -14 Td
+(ma-21 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Rec) Tj
+0 -14 Td
+(ommended action: escalate to desk 2 if delay exceeds 13 days. Cross-ref PO-2026-010-11.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 10.12: Operational note on inventory cycle 112. Vendors Alpha-10, Beta-12, and Gam) Tj
+0 -14 Td
+(ma-22 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Reco) Tj
+0 -14 Td
+(mmended action: escalate to desk 3 if delay exceeds 14 days. Cross-ref PO-2026-010-12.) Tj
+0 -14 Td
+() Tj
+ET
+endstream
+endobj
+24 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 25 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+25 0 obj
+<< /Length 3969 >>
+stream
+BT
+/F1 10 Tf
+50 742 Td
+(Quarterly Ops Brief -- Page 11) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 11.1: Operational note on inventory cycle 111. Vendors Alpha-11, Beta-1, and Gamma) Tj
+0 -14 Td
+(-12 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 1 if delay exceeds 3 days. Cross-ref PO-2026-011-01.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 11.2: Operational note on inventory cycle 112. Vendors Alpha-11, Beta-2, and Gamma) Tj
+0 -14 Td
+(-13 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 2 if delay exceeds 4 days. Cross-ref PO-2026-011-02.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 11.3: Operational note on inventory cycle 113. Vendors Alpha-11, Beta-3, and Gamma) Tj
+0 -14 Td
+(-14 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 3 if delay exceeds 5 days. Cross-ref PO-2026-011-03.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 11.4: Operational note on inventory cycle 114. Vendors Alpha-11, Beta-4, and Gamma) Tj
+0 -14 Td
+(-15 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 4 if delay exceeds 6 days. Cross-ref PO-2026-011-04.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 11.5: Operational note on inventory cycle 115. Vendors Alpha-11, Beta-5, and Gamma) Tj
+0 -14 Td
+(-16 shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 1 if delay exceeds 7 days. Cross-ref PO-2026-011-05.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 11.6: Operational note on inventory cycle 116. Vendors Alpha-11, Beta-6, and Gamma) Tj
+0 -14 Td
+(-17 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 2 if delay exceeds 8 days. Cross-ref PO-2026-011-06.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 11.7: Operational note on inventory cycle 117. Vendors Alpha-11, Beta-7, and Gamma) Tj
+0 -14 Td
+(-18 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=True. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 3 if delay exceeds 9 days. Cross-ref PO-2026-011-07.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 11.8: Operational note on inventory cycle 118. Vendors Alpha-11, Beta-8, and Gamma) Tj
+0 -14 Td
+(-19 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 4 if delay exceeds 10 days. Cross-ref PO-2026-011-08.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 11.9: Operational note on inventory cycle 119. Vendors Alpha-11, Beta-9, and Gamma) Tj
+0 -14 Td
+(-20 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 1 if delay exceeds 11 days. Cross-ref PO-2026-011-09.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 11.10: Operational note on inventory cycle 120. Vendors Alpha-11, Beta-10, and Gam) Tj
+0 -14 Td
+(ma-21 shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Reco) Tj
+0 -14 Td
+(mmended action: escalate to desk 2 if delay exceeds 12 days. Cross-ref PO-2026-011-10.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 11.11: Operational note on inventory cycle 121. Vendors Alpha-11, Beta-11, and Gam) Tj
+0 -14 Td
+(ma-22 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Rec) Tj
+0 -14 Td
+(ommended action: escalate to desk 3 if delay exceeds 13 days. Cross-ref PO-2026-011-11.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 11.12: Operational note on inventory cycle 122. Vendors Alpha-11, Beta-12, and Gam) Tj
+0 -14 Td
+(ma-23 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Reco) Tj
+0 -14 Td
+(mmended action: escalate to desk 4 if delay exceeds 14 days. Cross-ref PO-2026-011-12.) Tj
+0 -14 Td
+() Tj
+ET
+endstream
+endobj
+26 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 27 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+27 0 obj
+<< /Length 3969 >>
+stream
+BT
+/F1 10 Tf
+50 742 Td
+(Quarterly Ops Brief -- Page 12) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 12.1: Operational note on inventory cycle 121. Vendors Alpha-12, Beta-1, and Gamma) Tj
+0 -14 Td
+(-13 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 2 if delay exceeds 3 days. Cross-ref PO-2026-012-01.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 12.2: Operational note on inventory cycle 122. Vendors Alpha-12, Beta-2, and Gamma) Tj
+0 -14 Td
+(-14 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 3 if delay exceeds 4 days. Cross-ref PO-2026-012-02.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 12.3: Operational note on inventory cycle 123. Vendors Alpha-12, Beta-3, and Gamma) Tj
+0 -14 Td
+(-15 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 4 if delay exceeds 5 days. Cross-ref PO-2026-012-03.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 12.4: Operational note on inventory cycle 124. Vendors Alpha-12, Beta-4, and Gamma) Tj
+0 -14 Td
+(-16 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 1 if delay exceeds 6 days. Cross-ref PO-2026-012-04.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 12.5: Operational note on inventory cycle 125. Vendors Alpha-12, Beta-5, and Gamma) Tj
+0 -14 Td
+(-17 shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 2 if delay exceeds 7 days. Cross-ref PO-2026-012-05.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 12.6: Operational note on inventory cycle 126. Vendors Alpha-12, Beta-6, and Gamma) Tj
+0 -14 Td
+(-18 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 3 if delay exceeds 8 days. Cross-ref PO-2026-012-06.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 12.7: Operational note on inventory cycle 127. Vendors Alpha-12, Beta-7, and Gamma) Tj
+0 -14 Td
+(-19 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=True. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 4 if delay exceeds 9 days. Cross-ref PO-2026-012-07.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 12.8: Operational note on inventory cycle 128. Vendors Alpha-12, Beta-8, and Gamma) Tj
+0 -14 Td
+(-20 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 1 if delay exceeds 10 days. Cross-ref PO-2026-012-08.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 12.9: Operational note on inventory cycle 129. Vendors Alpha-12, Beta-9, and Gamma) Tj
+0 -14 Td
+(-21 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 2 if delay exceeds 11 days. Cross-ref PO-2026-012-09.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 12.10: Operational note on inventory cycle 130. Vendors Alpha-12, Beta-10, and Gam) Tj
+0 -14 Td
+(ma-22 shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Reco) Tj
+0 -14 Td
+(mmended action: escalate to desk 3 if delay exceeds 12 days. Cross-ref PO-2026-012-10.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 12.11: Operational note on inventory cycle 131. Vendors Alpha-12, Beta-11, and Gam) Tj
+0 -14 Td
+(ma-23 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Rec) Tj
+0 -14 Td
+(ommended action: escalate to desk 4 if delay exceeds 13 days. Cross-ref PO-2026-012-11.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 12.12: Operational note on inventory cycle 132. Vendors Alpha-12, Beta-12, and Gam) Tj
+0 -14 Td
+(ma-24 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Reco) Tj
+0 -14 Td
+(mmended action: escalate to desk 1 if delay exceeds 14 days. Cross-ref PO-2026-012-12.) Tj
+0 -14 Td
+() Tj
+ET
+endstream
+endobj
+28 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 29 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+29 0 obj
+<< /Length 3969 >>
+stream
+BT
+/F1 10 Tf
+50 742 Td
+(Quarterly Ops Brief -- Page 13) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 13.1: Operational note on inventory cycle 131. Vendors Alpha-13, Beta-1, and Gamma) Tj
+0 -14 Td
+(-14 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 3 if delay exceeds 3 days. Cross-ref PO-2026-013-01.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 13.2: Operational note on inventory cycle 132. Vendors Alpha-13, Beta-2, and Gamma) Tj
+0 -14 Td
+(-15 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 4 if delay exceeds 4 days. Cross-ref PO-2026-013-02.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 13.3: Operational note on inventory cycle 133. Vendors Alpha-13, Beta-3, and Gamma) Tj
+0 -14 Td
+(-16 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 1 if delay exceeds 5 days. Cross-ref PO-2026-013-03.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 13.4: Operational note on inventory cycle 134. Vendors Alpha-13, Beta-4, and Gamma) Tj
+0 -14 Td
+(-17 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 2 if delay exceeds 6 days. Cross-ref PO-2026-013-04.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 13.5: Operational note on inventory cycle 135. Vendors Alpha-13, Beta-5, and Gamma) Tj
+0 -14 Td
+(-18 shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 3 if delay exceeds 7 days. Cross-ref PO-2026-013-05.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 13.6: Operational note on inventory cycle 136. Vendors Alpha-13, Beta-6, and Gamma) Tj
+0 -14 Td
+(-19 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 4 if delay exceeds 8 days. Cross-ref PO-2026-013-06.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 13.7: Operational note on inventory cycle 137. Vendors Alpha-13, Beta-7, and Gamma) Tj
+0 -14 Td
+(-20 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=True. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 1 if delay exceeds 9 days. Cross-ref PO-2026-013-07.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 13.8: Operational note on inventory cycle 138. Vendors Alpha-13, Beta-8, and Gamma) Tj
+0 -14 Td
+(-21 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 2 if delay exceeds 10 days. Cross-ref PO-2026-013-08.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 13.9: Operational note on inventory cycle 139. Vendors Alpha-13, Beta-9, and Gamma) Tj
+0 -14 Td
+(-22 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 3 if delay exceeds 11 days. Cross-ref PO-2026-013-09.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 13.10: Operational note on inventory cycle 140. Vendors Alpha-13, Beta-10, and Gam) Tj
+0 -14 Td
+(ma-23 shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Reco) Tj
+0 -14 Td
+(mmended action: escalate to desk 4 if delay exceeds 12 days. Cross-ref PO-2026-013-10.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 13.11: Operational note on inventory cycle 141. Vendors Alpha-13, Beta-11, and Gam) Tj
+0 -14 Td
+(ma-24 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Rec) Tj
+0 -14 Td
+(ommended action: escalate to desk 1 if delay exceeds 13 days. Cross-ref PO-2026-013-11.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 13.12: Operational note on inventory cycle 142. Vendors Alpha-13, Beta-12, and Gam) Tj
+0 -14 Td
+(ma-25 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Reco) Tj
+0 -14 Td
+(mmended action: escalate to desk 2 if delay exceeds 14 days. Cross-ref PO-2026-013-12.) Tj
+0 -14 Td
+() Tj
+ET
+endstream
+endobj
+30 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 31 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+31 0 obj
+<< /Length 3969 >>
+stream
+BT
+/F1 10 Tf
+50 742 Td
+(Quarterly Ops Brief -- Page 14) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 14.1: Operational note on inventory cycle 141. Vendors Alpha-14, Beta-1, and Gamma) Tj
+0 -14 Td
+(-15 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 4 if delay exceeds 3 days. Cross-ref PO-2026-014-01.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 14.2: Operational note on inventory cycle 142. Vendors Alpha-14, Beta-2, and Gamma) Tj
+0 -14 Td
+(-16 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 1 if delay exceeds 4 days. Cross-ref PO-2026-014-02.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 14.3: Operational note on inventory cycle 143. Vendors Alpha-14, Beta-3, and Gamma) Tj
+0 -14 Td
+(-17 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 2 if delay exceeds 5 days. Cross-ref PO-2026-014-03.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 14.4: Operational note on inventory cycle 144. Vendors Alpha-14, Beta-4, and Gamma) Tj
+0 -14 Td
+(-18 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 3 if delay exceeds 6 days. Cross-ref PO-2026-014-04.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 14.5: Operational note on inventory cycle 145. Vendors Alpha-14, Beta-5, and Gamma) Tj
+0 -14 Td
+(-19 shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 4 if delay exceeds 7 days. Cross-ref PO-2026-014-05.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 14.6: Operational note on inventory cycle 146. Vendors Alpha-14, Beta-6, and Gamma) Tj
+0 -14 Td
+(-20 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 1 if delay exceeds 8 days. Cross-ref PO-2026-014-06.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 14.7: Operational note on inventory cycle 147. Vendors Alpha-14, Beta-7, and Gamma) Tj
+0 -14 Td
+(-21 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=True. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 2 if delay exceeds 9 days. Cross-ref PO-2026-014-07.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 14.8: Operational note on inventory cycle 148. Vendors Alpha-14, Beta-8, and Gamma) Tj
+0 -14 Td
+(-22 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 3 if delay exceeds 10 days. Cross-ref PO-2026-014-08.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 14.9: Operational note on inventory cycle 149. Vendors Alpha-14, Beta-9, and Gamma) Tj
+0 -14 Td
+(-23 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 4 if delay exceeds 11 days. Cross-ref PO-2026-014-09.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 14.10: Operational note on inventory cycle 150. Vendors Alpha-14, Beta-10, and Gam) Tj
+0 -14 Td
+(ma-24 shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Reco) Tj
+0 -14 Td
+(mmended action: escalate to desk 1 if delay exceeds 12 days. Cross-ref PO-2026-014-10.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 14.11: Operational note on inventory cycle 151. Vendors Alpha-14, Beta-11, and Gam) Tj
+0 -14 Td
+(ma-25 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Rec) Tj
+0 -14 Td
+(ommended action: escalate to desk 2 if delay exceeds 13 days. Cross-ref PO-2026-014-11.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 14.12: Operational note on inventory cycle 152. Vendors Alpha-14, Beta-12, and Gam) Tj
+0 -14 Td
+(ma-26 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Reco) Tj
+0 -14 Td
+(mmended action: escalate to desk 3 if delay exceeds 14 days. Cross-ref PO-2026-014-12.) Tj
+0 -14 Td
+() Tj
+ET
+endstream
+endobj
+32 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 33 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+33 0 obj
+<< /Length 3969 >>
+stream
+BT
+/F1 10 Tf
+50 742 Td
+(Quarterly Ops Brief -- Page 15) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 15.1: Operational note on inventory cycle 151. Vendors Alpha-15, Beta-1, and Gamma) Tj
+0 -14 Td
+(-16 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 1 if delay exceeds 3 days. Cross-ref PO-2026-015-01.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 15.2: Operational note on inventory cycle 152. Vendors Alpha-15, Beta-2, and Gamma) Tj
+0 -14 Td
+(-17 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 2 if delay exceeds 4 days. Cross-ref PO-2026-015-02.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 15.3: Operational note on inventory cycle 153. Vendors Alpha-15, Beta-3, and Gamma) Tj
+0 -14 Td
+(-18 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 3 if delay exceeds 5 days. Cross-ref PO-2026-015-03.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 15.4: Operational note on inventory cycle 154. Vendors Alpha-15, Beta-4, and Gamma) Tj
+0 -14 Td
+(-19 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 4 if delay exceeds 6 days. Cross-ref PO-2026-015-04.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 15.5: Operational note on inventory cycle 155. Vendors Alpha-15, Beta-5, and Gamma) Tj
+0 -14 Td
+(-20 shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 1 if delay exceeds 7 days. Cross-ref PO-2026-015-05.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 15.6: Operational note on inventory cycle 156. Vendors Alpha-15, Beta-6, and Gamma) Tj
+0 -14 Td
+(-21 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 2 if delay exceeds 8 days. Cross-ref PO-2026-015-06.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 15.7: Operational note on inventory cycle 157. Vendors Alpha-15, Beta-7, and Gamma) Tj
+0 -14 Td
+(-22 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=True. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 3 if delay exceeds 9 days. Cross-ref PO-2026-015-07.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 15.8: Operational note on inventory cycle 158. Vendors Alpha-15, Beta-8, and Gamma) Tj
+0 -14 Td
+(-23 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 4 if delay exceeds 10 days. Cross-ref PO-2026-015-08.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 15.9: Operational note on inventory cycle 159. Vendors Alpha-15, Beta-9, and Gamma) Tj
+0 -14 Td
+(-24 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 1 if delay exceeds 11 days. Cross-ref PO-2026-015-09.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 15.10: Operational note on inventory cycle 160. Vendors Alpha-15, Beta-10, and Gam) Tj
+0 -14 Td
+(ma-25 shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Reco) Tj
+0 -14 Td
+(mmended action: escalate to desk 2 if delay exceeds 12 days. Cross-ref PO-2026-015-10.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 15.11: Operational note on inventory cycle 161. Vendors Alpha-15, Beta-11, and Gam) Tj
+0 -14 Td
+(ma-26 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Rec) Tj
+0 -14 Td
+(ommended action: escalate to desk 3 if delay exceeds 13 days. Cross-ref PO-2026-015-11.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 15.12: Operational note on inventory cycle 162. Vendors Alpha-15, Beta-12, and Gam) Tj
+0 -14 Td
+(ma-27 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Reco) Tj
+0 -14 Td
+(mmended action: escalate to desk 4 if delay exceeds 14 days. Cross-ref PO-2026-015-12.) Tj
+0 -14 Td
+() Tj
+ET
+endstream
+endobj
+34 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 35 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+35 0 obj
+<< /Length 3969 >>
+stream
+BT
+/F1 10 Tf
+50 742 Td
+(Quarterly Ops Brief -- Page 16) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 16.1: Operational note on inventory cycle 161. Vendors Alpha-16, Beta-1, and Gamma) Tj
+0 -14 Td
+(-17 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 2 if delay exceeds 3 days. Cross-ref PO-2026-016-01.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 16.2: Operational note on inventory cycle 162. Vendors Alpha-16, Beta-2, and Gamma) Tj
+0 -14 Td
+(-18 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 3 if delay exceeds 4 days. Cross-ref PO-2026-016-02.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 16.3: Operational note on inventory cycle 163. Vendors Alpha-16, Beta-3, and Gamma) Tj
+0 -14 Td
+(-19 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 4 if delay exceeds 5 days. Cross-ref PO-2026-016-03.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 16.4: Operational note on inventory cycle 164. Vendors Alpha-16, Beta-4, and Gamma) Tj
+0 -14 Td
+(-20 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 1 if delay exceeds 6 days. Cross-ref PO-2026-016-04.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 16.5: Operational note on inventory cycle 165. Vendors Alpha-16, Beta-5, and Gamma) Tj
+0 -14 Td
+(-21 shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 2 if delay exceeds 7 days. Cross-ref PO-2026-016-05.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 16.6: Operational note on inventory cycle 166. Vendors Alpha-16, Beta-6, and Gamma) Tj
+0 -14 Td
+(-22 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 3 if delay exceeds 8 days. Cross-ref PO-2026-016-06.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 16.7: Operational note on inventory cycle 167. Vendors Alpha-16, Beta-7, and Gamma) Tj
+0 -14 Td
+(-23 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=True. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 4 if delay exceeds 9 days. Cross-ref PO-2026-016-07.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 16.8: Operational note on inventory cycle 168. Vendors Alpha-16, Beta-8, and Gamma) Tj
+0 -14 Td
+(-24 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 1 if delay exceeds 10 days. Cross-ref PO-2026-016-08.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 16.9: Operational note on inventory cycle 169. Vendors Alpha-16, Beta-9, and Gamma) Tj
+0 -14 Td
+(-25 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 2 if delay exceeds 11 days. Cross-ref PO-2026-016-09.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 16.10: Operational note on inventory cycle 170. Vendors Alpha-16, Beta-10, and Gam) Tj
+0 -14 Td
+(ma-26 shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Reco) Tj
+0 -14 Td
+(mmended action: escalate to desk 3 if delay exceeds 12 days. Cross-ref PO-2026-016-10.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 16.11: Operational note on inventory cycle 171. Vendors Alpha-16, Beta-11, and Gam) Tj
+0 -14 Td
+(ma-27 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Rec) Tj
+0 -14 Td
+(ommended action: escalate to desk 4 if delay exceeds 13 days. Cross-ref PO-2026-016-11.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 16.12: Operational note on inventory cycle 172. Vendors Alpha-16, Beta-12, and Gam) Tj
+0 -14 Td
+(ma-28 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Reco) Tj
+0 -14 Td
+(mmended action: escalate to desk 1 if delay exceeds 14 days. Cross-ref PO-2026-016-12.) Tj
+0 -14 Td
+() Tj
+ET
+endstream
+endobj
+36 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 37 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+37 0 obj
+<< /Length 3969 >>
+stream
+BT
+/F1 10 Tf
+50 742 Td
+(Quarterly Ops Brief -- Page 17) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 17.1: Operational note on inventory cycle 171. Vendors Alpha-17, Beta-1, and Gamma) Tj
+0 -14 Td
+(-18 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 3 if delay exceeds 3 days. Cross-ref PO-2026-017-01.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 17.2: Operational note on inventory cycle 172. Vendors Alpha-17, Beta-2, and Gamma) Tj
+0 -14 Td
+(-19 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 4 if delay exceeds 4 days. Cross-ref PO-2026-017-02.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 17.3: Operational note on inventory cycle 173. Vendors Alpha-17, Beta-3, and Gamma) Tj
+0 -14 Td
+(-20 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 1 if delay exceeds 5 days. Cross-ref PO-2026-017-03.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 17.4: Operational note on inventory cycle 174. Vendors Alpha-17, Beta-4, and Gamma) Tj
+0 -14 Td
+(-21 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 2 if delay exceeds 6 days. Cross-ref PO-2026-017-04.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 17.5: Operational note on inventory cycle 175. Vendors Alpha-17, Beta-5, and Gamma) Tj
+0 -14 Td
+(-22 shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 3 if delay exceeds 7 days. Cross-ref PO-2026-017-05.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 17.6: Operational note on inventory cycle 176. Vendors Alpha-17, Beta-6, and Gamma) Tj
+0 -14 Td
+(-23 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 4 if delay exceeds 8 days. Cross-ref PO-2026-017-06.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 17.7: Operational note on inventory cycle 177. Vendors Alpha-17, Beta-7, and Gamma) Tj
+0 -14 Td
+(-24 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=True. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 1 if delay exceeds 9 days. Cross-ref PO-2026-017-07.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 17.8: Operational note on inventory cycle 178. Vendors Alpha-17, Beta-8, and Gamma) Tj
+0 -14 Td
+(-25 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 2 if delay exceeds 10 days. Cross-ref PO-2026-017-08.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 17.9: Operational note on inventory cycle 179. Vendors Alpha-17, Beta-9, and Gamma) Tj
+0 -14 Td
+(-26 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 3 if delay exceeds 11 days. Cross-ref PO-2026-017-09.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 17.10: Operational note on inventory cycle 180. Vendors Alpha-17, Beta-10, and Gam) Tj
+0 -14 Td
+(ma-27 shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Reco) Tj
+0 -14 Td
+(mmended action: escalate to desk 4 if delay exceeds 12 days. Cross-ref PO-2026-017-10.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 17.11: Operational note on inventory cycle 181. Vendors Alpha-17, Beta-11, and Gam) Tj
+0 -14 Td
+(ma-28 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Rec) Tj
+0 -14 Td
+(ommended action: escalate to desk 1 if delay exceeds 13 days. Cross-ref PO-2026-017-11.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 17.12: Operational note on inventory cycle 182. Vendors Alpha-17, Beta-12, and Gam) Tj
+0 -14 Td
+(ma-29 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Reco) Tj
+0 -14 Td
+(mmended action: escalate to desk 2 if delay exceeds 14 days. Cross-ref PO-2026-017-12.) Tj
+0 -14 Td
+() Tj
+ET
+endstream
+endobj
+38 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 39 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+39 0 obj
+<< /Length 3969 >>
+stream
+BT
+/F1 10 Tf
+50 742 Td
+(Quarterly Ops Brief -- Page 18) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 18.1: Operational note on inventory cycle 181. Vendors Alpha-18, Beta-1, and Gamma) Tj
+0 -14 Td
+(-19 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 4 if delay exceeds 3 days. Cross-ref PO-2026-018-01.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 18.2: Operational note on inventory cycle 182. Vendors Alpha-18, Beta-2, and Gamma) Tj
+0 -14 Td
+(-20 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 1 if delay exceeds 4 days. Cross-ref PO-2026-018-02.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 18.3: Operational note on inventory cycle 183. Vendors Alpha-18, Beta-3, and Gamma) Tj
+0 -14 Td
+(-21 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 2 if delay exceeds 5 days. Cross-ref PO-2026-018-03.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 18.4: Operational note on inventory cycle 184. Vendors Alpha-18, Beta-4, and Gamma) Tj
+0 -14 Td
+(-22 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 3 if delay exceeds 6 days. Cross-ref PO-2026-018-04.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 18.5: Operational note on inventory cycle 185. Vendors Alpha-18, Beta-5, and Gamma) Tj
+0 -14 Td
+(-23 shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 4 if delay exceeds 7 days. Cross-ref PO-2026-018-05.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 18.6: Operational note on inventory cycle 186. Vendors Alpha-18, Beta-6, and Gamma) Tj
+0 -14 Td
+(-24 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 1 if delay exceeds 8 days. Cross-ref PO-2026-018-06.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 18.7: Operational note on inventory cycle 187. Vendors Alpha-18, Beta-7, and Gamma) Tj
+0 -14 Td
+(-25 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=True. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 2 if delay exceeds 9 days. Cross-ref PO-2026-018-07.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 18.8: Operational note on inventory cycle 188. Vendors Alpha-18, Beta-8, and Gamma) Tj
+0 -14 Td
+(-26 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 3 if delay exceeds 10 days. Cross-ref PO-2026-018-08.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 18.9: Operational note on inventory cycle 189. Vendors Alpha-18, Beta-9, and Gamma) Tj
+0 -14 Td
+(-27 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 4 if delay exceeds 11 days. Cross-ref PO-2026-018-09.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 18.10: Operational note on inventory cycle 190. Vendors Alpha-18, Beta-10, and Gam) Tj
+0 -14 Td
+(ma-28 shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Reco) Tj
+0 -14 Td
+(mmended action: escalate to desk 1 if delay exceeds 12 days. Cross-ref PO-2026-018-10.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 18.11: Operational note on inventory cycle 191. Vendors Alpha-18, Beta-11, and Gam) Tj
+0 -14 Td
+(ma-29 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Rec) Tj
+0 -14 Td
+(ommended action: escalate to desk 2 if delay exceeds 13 days. Cross-ref PO-2026-018-11.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 18.12: Operational note on inventory cycle 192. Vendors Alpha-18, Beta-12, and Gam) Tj
+0 -14 Td
+(ma-30 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Reco) Tj
+0 -14 Td
+(mmended action: escalate to desk 3 if delay exceeds 14 days. Cross-ref PO-2026-018-12.) Tj
+0 -14 Td
+() Tj
+ET
+endstream
+endobj
+40 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 41 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+41 0 obj
+<< /Length 3969 >>
+stream
+BT
+/F1 10 Tf
+50 742 Td
+(Quarterly Ops Brief -- Page 19) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 19.1: Operational note on inventory cycle 191. Vendors Alpha-19, Beta-1, and Gamma) Tj
+0 -14 Td
+(-20 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 1 if delay exceeds 3 days. Cross-ref PO-2026-019-01.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 19.2: Operational note on inventory cycle 192. Vendors Alpha-19, Beta-2, and Gamma) Tj
+0 -14 Td
+(-21 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 2 if delay exceeds 4 days. Cross-ref PO-2026-019-02.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 19.3: Operational note on inventory cycle 193. Vendors Alpha-19, Beta-3, and Gamma) Tj
+0 -14 Td
+(-22 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 3 if delay exceeds 5 days. Cross-ref PO-2026-019-03.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 19.4: Operational note on inventory cycle 194. Vendors Alpha-19, Beta-4, and Gamma) Tj
+0 -14 Td
+(-23 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 4 if delay exceeds 6 days. Cross-ref PO-2026-019-04.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 19.5: Operational note on inventory cycle 195. Vendors Alpha-19, Beta-5, and Gamma) Tj
+0 -14 Td
+(-24 shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 1 if delay exceeds 7 days. Cross-ref PO-2026-019-05.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 19.6: Operational note on inventory cycle 196. Vendors Alpha-19, Beta-6, and Gamma) Tj
+0 -14 Td
+(-25 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 2 if delay exceeds 8 days. Cross-ref PO-2026-019-06.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 19.7: Operational note on inventory cycle 197. Vendors Alpha-19, Beta-7, and Gamma) Tj
+0 -14 Td
+(-26 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=True. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 3 if delay exceeds 9 days. Cross-ref PO-2026-019-07.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 19.8: Operational note on inventory cycle 198. Vendors Alpha-19, Beta-8, and Gamma) Tj
+0 -14 Td
+(-27 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 4 if delay exceeds 10 days. Cross-ref PO-2026-019-08.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 19.9: Operational note on inventory cycle 199. Vendors Alpha-19, Beta-9, and Gamma) Tj
+0 -14 Td
+(-28 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 1 if delay exceeds 11 days. Cross-ref PO-2026-019-09.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 19.10: Operational note on inventory cycle 200. Vendors Alpha-19, Beta-10, and Gam) Tj
+0 -14 Td
+(ma-29 shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Reco) Tj
+0 -14 Td
+(mmended action: escalate to desk 2 if delay exceeds 12 days. Cross-ref PO-2026-019-10.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 19.11: Operational note on inventory cycle 201. Vendors Alpha-19, Beta-11, and Gam) Tj
+0 -14 Td
+(ma-30 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Rec) Tj
+0 -14 Td
+(ommended action: escalate to desk 3 if delay exceeds 13 days. Cross-ref PO-2026-019-11.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 19.12: Operational note on inventory cycle 202. Vendors Alpha-19, Beta-12, and Gam) Tj
+0 -14 Td
+(ma-31 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Reco) Tj
+0 -14 Td
+(mmended action: escalate to desk 4 if delay exceeds 14 days. Cross-ref PO-2026-019-12.) Tj
+0 -14 Td
+() Tj
+ET
+endstream
+endobj
+42 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 43 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+43 0 obj
+<< /Length 3969 >>
+stream
+BT
+/F1 10 Tf
+50 742 Td
+(Quarterly Ops Brief -- Page 20) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 20.1: Operational note on inventory cycle 201. Vendors Alpha-20, Beta-1, and Gamma) Tj
+0 -14 Td
+(-21 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 2 if delay exceeds 3 days. Cross-ref PO-2026-020-01.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 20.2: Operational note on inventory cycle 202. Vendors Alpha-20, Beta-2, and Gamma) Tj
+0 -14 Td
+(-22 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 3 if delay exceeds 4 days. Cross-ref PO-2026-020-02.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 20.3: Operational note on inventory cycle 203. Vendors Alpha-20, Beta-3, and Gamma) Tj
+0 -14 Td
+(-23 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 4 if delay exceeds 5 days. Cross-ref PO-2026-020-03.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 20.4: Operational note on inventory cycle 204. Vendors Alpha-20, Beta-4, and Gamma) Tj
+0 -14 Td
+(-24 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 1 if delay exceeds 6 days. Cross-ref PO-2026-020-04.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 20.5: Operational note on inventory cycle 205. Vendors Alpha-20, Beta-5, and Gamma) Tj
+0 -14 Td
+(-25 shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 2 if delay exceeds 7 days. Cross-ref PO-2026-020-05.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 20.6: Operational note on inventory cycle 206. Vendors Alpha-20, Beta-6, and Gamma) Tj
+0 -14 Td
+(-26 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 3 if delay exceeds 8 days. Cross-ref PO-2026-020-06.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 20.7: Operational note on inventory cycle 207. Vendors Alpha-20, Beta-7, and Gamma) Tj
+0 -14 Td
+(-27 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=True. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 4 if delay exceeds 9 days. Cross-ref PO-2026-020-07.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 20.8: Operational note on inventory cycle 208. Vendors Alpha-20, Beta-8, and Gamma) Tj
+0 -14 Td
+(-28 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Recom) Tj
+0 -14 Td
+(mended action: escalate to desk 1 if delay exceeds 10 days. Cross-ref PO-2026-020-08.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 20.9: Operational note on inventory cycle 209. Vendors Alpha-20, Beta-9, and Gamma) Tj
+0 -14 Td
+(-29 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Recomm) Tj
+0 -14 Td
+(ended action: escalate to desk 2 if delay exceeds 11 days. Cross-ref PO-2026-020-09.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 20.10: Operational note on inventory cycle 210. Vendors Alpha-20, Beta-10, and Gam) Tj
+0 -14 Td
+(ma-30 shipped delayed lots. Risk flags: late=False, partial=True, quality_hold=False. Reco) Tj
+0 -14 Td
+(mmended action: escalate to desk 3 if delay exceeds 12 days. Cross-ref PO-2026-020-10.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 20.11: Operational note on inventory cycle 211. Vendors Alpha-20, Beta-11, and Gam) Tj
+0 -14 Td
+(ma-31 shipped delayed lots. Risk flags: late=False, partial=False, quality_hold=False. Rec) Tj
+0 -14 Td
+(ommended action: escalate to desk 4 if delay exceeds 13 days. Cross-ref PO-2026-020-11.) Tj
+0 -14 Td
+() Tj
+0 -14 Td
+(Section 20.12: Operational note on inventory cycle 212. Vendors Alpha-20, Beta-12, and Gam) Tj
+0 -14 Td
+(ma-32 shipped delayed lots. Risk flags: late=True, partial=False, quality_hold=False. Reco) Tj
+0 -14 Td
+(mmended action: escalate to desk 1 if delay exceeds 14 days. Cross-ref PO-2026-020-12.) Tj
+0 -14 Td
+() Tj
+ET
+endstream
+endobj
+xref
+0 44
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000247 00000 n 
+0000000317 00000 n 
+0000000443 00000 n 
+0000004418 00000 n 
+0000004544 00000 n 
+0000008520 00000 n 
+0000008646 00000 n 
+0000012623 00000 n 
+0000012751 00000 n 
+0000016730 00000 n 
+0000016858 00000 n 
+0000020838 00000 n 
+0000020966 00000 n 
+0000024947 00000 n 
+0000025075 00000 n 
+0000029010 00000 n 
+0000029138 00000 n 
+0000033121 00000 n 
+0000033249 00000 n 
+0000037236 00000 n 
+0000037364 00000 n 
+0000041385 00000 n 
+0000041513 00000 n 
+0000045534 00000 n 
+0000045662 00000 n 
+0000049683 00000 n 
+0000049811 00000 n 
+0000053832 00000 n 
+0000053960 00000 n 
+0000057981 00000 n 
+0000058109 00000 n 
+0000062130 00000 n 
+0000062258 00000 n 
+0000066279 00000 n 
+0000066407 00000 n 
+0000070428 00000 n 
+0000070556 00000 n 
+0000074577 00000 n 
+0000074705 00000 n 
+0000078726 00000 n 
+0000078854 00000 n 
+trailer
+<< /Size 44 /Root 1 0 R >>
+startxref
+82875
+%%EOF

@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grokbot-comptools"
+version = "0.12.0"
+description = "Filtered document, table and web-page digests, plus geocode and printable US points map helpers for the Grok Bot computer"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.11"
+dependencies = [
+  "pypdf>=5.0.0,<7",
+  "pandas>=2.2.0,<4",
+  "tabulate>=0.9.0",
+  "openpyxl>=3.1.0",
+  "xlrd>=2.0.1",
+  "geopy>=2.4.0,<3",
+  "trafilatura>=1.12.0,<2.3",
+  "matplotlib>=3.8.0,<4",
+  "reportlab>=4.0,<5",
+]
+
+[tool.setuptools.package-data]
+gb = ["data/*"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+gb = "gb.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
