@@ -389,6 +389,46 @@ def build_parser() -> argparse.ArgumentParser:
     )
     mapper.set_defaults(func=_defer("gb.mapcmd", "cmd_map"))
 
+    shop = sub.add_parser(
+        "shop",
+        help="Free price comparison: Bing Shopping + Slickdeals (firecrawl-local), UPCitemdb; optional eBay/Best Buy keys",
+        description=(
+            "Free-only price comparison. Amazon itself is never fetched: Amazon prices "
+            "come from Bing Shopping and Slickdeals pages read with the optional "
+            "firecrawl-local binary. A site that returns a challenge, captcha or 403 is "
+            "marked blocked and skipped (no evasion). UPCitemdb (no key) answers "
+            "UPC/EAN/ISBN-13 barcodes. eBay Browse and Best Buy are used only when "
+            "EBAY_CLIENT_ID + EBAY_CLIENT_SECRET or BESTBUY_API_KEY are set. "
+            "One line per offer: price, seller, condition, title, as-of, provider."
+        ),
+    )
+    shop_sub = shop.add_subparsers(dest="shop_cmd", required=True)
+
+    def _shop_query_args(sp: argparse.ArgumentParser) -> None:
+        sp.add_argument("query", nargs="+", help="Product name, or a UPC/EAN/ISBN-13 barcode")
+        sp.add_argument(
+            "--sites",
+            default=None,
+            help="Comma list of providers: bing,slickdeals,upcitemdb,ebay,bestbuy (default: all enabled)",
+        )
+        sp.add_argument(
+            "--amazon",
+            action="store_true",
+            help="Only offers sold by Amazon (as listed on third-party comparison pages)",
+        )
+        sp.add_argument("--max-price", dest="max_price", type=float, default=None, help="Drop offers above this price")
+        sp.add_argument("--limit", type=int, default=12, help="Max offers printed (default: 12; 0 = all)")
+        sp.add_argument("--stale", action="store_true", help="Include old/expired deals and stale barcode offers")
+        sp.add_argument("--no-cache", dest="no_cache", action="store_true", help="Do not use the 30-minute result cache")
+        sp.add_argument("--json", action="store_true", help="Emit JSON (offers + per-provider status)")
+        sp.set_defaults(func=_defer("gb.shop", "cmd_shop"))
+
+    _shop_query_args(shop_sub.add_parser("search", help="Search offers across enabled providers"))
+    _shop_query_args(shop_sub.add_parser("price", help="Same as search; give a product name or barcode"))
+    shop_sub.add_parser("providers", help="Show which providers are enabled and how to enable the rest").set_defaults(
+        func=_defer("gb.shop", "cmd_shop")
+    )
+
     return parser
 
 

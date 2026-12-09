@@ -36,6 +36,7 @@ After **Update / Recover Agent Computer**, invoke `gb` (or `gb bootstrap`) — i
 | `gb bootstrap` | `gb bootstrap --check` |
 | `gb geocode` | `gb geocode "123 Main St, Springfield IL"` |
 | `gb map` | `gb map --sqlite points.sqlite --legend-csv legend.csv --png map.png --pdf map.pdf` |
+| `gb shop` | `gb shop search "lodge 10.25 inch cast iron skillet" --limit 8` |
 
 Small files: read them directly. Prefer the filtered form on large inputs.
 
@@ -76,6 +77,31 @@ Stdout returns **digest path + preview + citations**, not the whole file.
 
 Image-only / scanned PDFs: `gb doc` exits **code 2** with an OCR hint (`ocrmypdf` then re-run).
 
+### `gb shop` (free price comparison)
+
+```bash
+gb shop search "atomic habits james clear"        # offers from every enabled provider, cheapest first
+gb shop search "anker 735 nano ii 65w" --amazon   # only rows sold by Amazon (as listed on comparison pages)
+gb shop price 9780735211292                      # UPC/EAN/ISBN-13 -> UPCitemdb (no key)
+gb shop providers                                # which providers are enabled, and how to enable the rest
+```
+
+Free only, and Amazon's own site and API are never used. Providers:
+
+| Provider | Source | Needs |
+|----------|--------|-------|
+| `bing` | Bing Shopping page via `firecrawl-local` (lists Amazon, Walmart, Target, eBay, ... rows) | `firecrawl-local` on PATH |
+| `slickdeals` | Slickdeals deal search via `firecrawl-local` (deal posts, often old; old/expired hidden unless `--stale`) | `firecrawl-local` on PATH |
+| `upcitemdb` | UPCitemdb free trial lookup (barcode only; offers can be years old, marked stale) | nothing |
+| `ebay` | eBay Browse API | `EBAY_CLIENT_ID` + `EBAY_CLIENT_SECRET` (free developer account) |
+| `bestbuy` | Best Buy Products API | `BESTBUY_API_KEY` (free developer key) |
+
+Output is one line per offer: price (and "was" price), seller, condition, title, as-of date, provider. The last line gives each provider's status (ok N, blocked, skipped, error). `--json` gives the same data as JSON.
+
+A site that answers with a bot check, captcha or 403 is marked **blocked**, remembered for 6 hours, and skipped. `gb shop` never uses stealth headers, proxies or challenge solvers, and never fetches amazon.com. Results are cached for 30 minutes (`GB_SHOP_CACHE` overrides the cache directory, default `~/.cache/gb/shop`). Exit **3** means no provider could answer; stderr lists how to enable one. Keys are read from the environment only and are never written to disk.
+
+Caveats: Bing Shopping results vary between loads, so an Amazon row is not guaranteed on every query, and the Amazon row can be a different variant or bundle (check the title). Bing rows have no per-offer link. Slickdeals prices are deal-post prices, not live prices.
+
 ### Optional: firecrawl-local first
 
 [Firecrawl Local](https://docs.firecrawl.dev/quickstarts/firecrawl-local) (`firecrawl-local`, Apache-2.0) is an optional system binary. When it is on `PATH`, `gb fetch` tries it **first** (`scrape <url> --markdown`, `FIRECRAWL_CLOUD=off`, browser `auto`), lightly cleans the markdown (drop images, unwrap links, drop link-only nav runs), then falls back to trafilatura if firecrawl is missing, fails, times out, or returns empty/thin output. Install if wanted: `cargo install firecrawl-local --version 0.1.1`. Do **not** pass `--public-only`. Disable firecrawl with `--no-fallback` or `GB_FETCH_FALLBACK=off`. Details: [docs/UPSTREAM.md](docs/UPSTREAM.md).
@@ -89,7 +115,7 @@ Image-only / scanned PDFs: `gb doc` exits **code 2** with an OCR hint (`ocrmypdf
 Repo skills under `skills/` tell an agent when to use these tools:
 
 - `skills/file-and-context-rails` — prefer `gb doc` / `gb table` / `gb fetch` or a capped `rg` over dumping large files into context
-- `skills/shopping-site-access` — use a real browser for retail price checks (curl is often blocked)
+- `skills/shopping-site-access` — try `gb shop` first for price checks; fall back to a real browser for retail sites (curl is often blocked)
 
 ## Public scope
 

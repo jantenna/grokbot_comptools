@@ -1,11 +1,26 @@
 ---
 name: shopping-site-access
-description: Use when a task opens a retail site for a price or a product check. Use the real browser, not curl. Amazon is special-cased.
+description: Use when a task needs a price or a product check on a retail site. Try gb shop first; fall back to the real browser, not curl. Amazon is special-cased.
 ---
 
 # Shopping site access
 
-## Amazon (special case)
+## 1. Try `gb shop` first
+
+`gb shop` compares prices from free sources and prints one line per offer. It never fetches amazon.com. Amazon prices come from third-party comparison pages (Bing Shopping, Slickdeals) read with the optional `firecrawl-local` binary.
+
+```bash
+gb shop search "atomic habits james clear"          # all enabled providers, cheapest first
+gb shop search "anker 735 nano ii 65w" --amazon     # only rows sold by Amazon
+gb shop price 9780735211292                        # barcode (UPC/EAN/ISBN-13) via UPCitemdb, no key
+gb shop providers                                  # what is enabled and how to enable the rest
+```
+
+- A site that returns a bot check, captcha or 403 is marked blocked and skipped. Do not retry it with tricks.
+- Check the title: a comparison row can be a different variant or bundle. Slickdeals rows are deal posts, not live prices.
+- If `gb shop` finds nothing usable (exit 3, no relevant rows, or no Amazon row), go to the browser steps below.
+
+## 2. Amazon (special case)
 
 Amazon refuses AI agents. It shows a page saying so on the checkpoint. **Never** try to get past that page. Do not click through, retry with tricks, or use curl/proxies against Amazon.
 
@@ -16,7 +31,7 @@ For Amazon prices, use only:
 
 Do not scrape Amazon itself for prices.
 
-## Other retailers (real browser)
+## 3. Other retailers (real browser)
 
 For Best Buy, Walmart, Target, B&H, Costco, eBay, and similar retail sites, use the **real browser**, not curl. curl was blocked on Best Buy, Walmart, Target, B&H, and Costco while the real browser loaded them (measured). A 403 from curl is not a verdict about the site. Retry once in the browser.
 
