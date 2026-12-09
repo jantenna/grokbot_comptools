@@ -4,6 +4,8 @@ Small CLI helpers for **Grok Bot** Linux computers (agent boxes). `gb` keeps lar
 
 **License:** Apache-2.0 (see [LICENSE](LICENSE)). Package name: `grokbot-comptools`. Upstream credits: [docs/UPSTREAM.md](docs/UPSTREAM.md).
 
+**Setting up a bot team?** See the [Grok Bot setup guide](docs/SETUP-GUIDE.md): a copy-paste prompt that interviews you first, then proposes a conductor bot, one bot per company or project, and shared utility bots.
+
 ## Why
 
 On an agent box, pasting a whole PDF, spreadsheet, or web page into chat burns tokens and time. `gb` filters first (`--query`, `--where`, `--contains`, `--stats`) and writes a short digest. Measured on the 20-page synthetic brief in `tests/fixtures/sample_ops_brief.pdf`: full text is 64,385 chars; `gb doc --query cold-chain --max-chars 2000` is about 2,000 chars plus a short preview (~97% fewer).
