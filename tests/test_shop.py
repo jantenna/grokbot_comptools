@@ -145,3 +145,34 @@ def test_cli_providers(capsys) -> None:
     assert main(["shop", "providers"]) == 0
     out = capsys.readouterr().out
     assert "upcitemdb" in out and "ebay" in out
+
+_SD_BRACKET_TITLE = """- Popular
+
+  [![[NEW] $14.90 | Lodge Wanderlust Series Cast Iron Tent Skillet at Amazon](img)](https://slickdeals.net/f/20480325-new-lodge-tent-skillet)
+
+  [[NEW] $14.90 | Lodge Wanderlust Series Cast Iron Tent Skillet at Amazon](https://slickdeals.net/f/20480325-new-lodge-tent-skillet?src=x)
+
+  Found by user1 • Dec 5, 2026 12:04 PM
+
+  [$15$2025% off](https://slickdeals.net/f/20480325-new-lodge-tent-skillet?src=x)
+
+  \\+ Free S&Hat Amazon
+
+  [2](https://slickdeals.net/f/20480325-new-lodge-tent-skillet?src=x#commentsSection)
+
+  Last Comment by:
+
+  [user2](https://slickdeals.net/f/20480325-new-lodge-tent-skillet?src=x&p=1#post1)
+"""
+
+
+def test_slickdeals_bracketed_title_not_commenter_and_glued_store() -> None:
+    offs = shop.parse_slickdeals(_SD_BRACKET_TITLE, TODAY)
+    assert len(offs) == 1
+    o = offs[0]
+    # Title has "[NEW]"; the last-commenter username must never become the title.
+    assert o.title == "[NEW] $14.90 | Lodge Wanderlust Series Cast Iron Tent Skillet at Amazon"
+    assert o.price == 14.90 and o.was == 20.00
+    # "+ Free S&H" glued to "at Amazon" still yields the store.
+    assert o.site == "Amazon" and shop.is_amazon(o)
+    assert shop.relevant(o, "lodge skillet")

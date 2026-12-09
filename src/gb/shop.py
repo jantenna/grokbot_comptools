@@ -180,10 +180,14 @@ def parse_bing(md: str, today: str) -> list[Offer]:
     return out
 
 
-_SD_STORE = re.compile(r"^\s*at (.+?)\s*$", re.M)
+_SD_STORE = re.compile(r"at[ \t]+([^\s\n\[\](][^\n\[\]()]{0,40}?)\s*$", re.M)
 _SD_BLOCKS = re.compile(r"\n(?=- )")
-_SD_THREAD = re.compile(r"\[([^\]]+)\]\((https://slickdeals\.net/f/[^)\s#?]+)[^)\s]*\)")
-_SD_IMG_THREAD = re.compile(r"\[!\[([^\]]+)\]\([^)]*\)\]\((https://slickdeals\.net/f/[^)\s#?]+)[^)\s]*\)")
+# Image-wrapped thread link "[![alt](img)](thread)"; dropped before picking the title.
+_SD_IMG_WRAP = re.compile(r"\[!\[[^\]]*\]\([^)]*\)\]\(https://slickdeals\.net/f/[^)\s]+\)")
+# Link text may contain one level of [brackets], e.g. "[NEW] $14.90 | Lodge Skillet".
+_SD_TITLE = re.compile(
+    r"(?<!!)\[((?:[^\[\]]|\[[^\[\]]*\])+)\]\((https://slickdeals\.net/f/[^)\s#?]+)"
+)
 _SD_PRICE = re.compile(r"\[\$([\d,]+(?:\.\d+)?)(?:\$([\d,]+(?:\.\d+)?))?")
 _SD_DATE = re.compile(r"• ([A-Z][a-z]{2} \d{1,2}, \d{4})")
 
@@ -215,9 +219,10 @@ def _was(price, digits):
 def parse_slickdeals(md: str, today: str) -> list[Offer]:
     out: list[Offer] = []
     for blk in _SD_BLOCKS.split(md):
-        cands = _SD_IMG_THREAD.findall(blk) + [
-            c for c in _SD_THREAD.findall(blk) if not c[0].lstrip().startswith("!")
-        ]
+        # The deal title is the thread link above "Found by"; links below it are the
+        # price, the comment count and the last commenter (a forum username).
+        head = _SD_IMG_WRAP.sub("", blk.split("Found by")[0])
+        cands = _SD_TITLE.findall(head)
         cands = [
             c for c in cands
             if not c[0].strip().isdigit()
